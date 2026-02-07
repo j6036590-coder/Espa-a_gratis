@@ -1,0 +1,73 @@
+#EXTM3U
+
+############################
+# GRUPO 1: TV EN DIRECTO
+############################
+
+#EXTINF:-1 group-title="TV en Directo|Español|Infantil 0-6",Clan RTVE
+https://rtvelivestream.akamaized.net/rtvesec/clan/clan_main.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Infantil 6-12",Pluto TV Kids
+https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f2a9f8b8a1e93000718f8a5/master.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Educativo",La 2 RTVE
+https://rtvelivestream.akamaized.net/rtvesec/la2/la2_main.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Familiar",La 1 RTVE
+https://rtvelivestream.akamaized.net/rtvesec/la1/la1_main.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Autonómicos",À Punt
+https://apuntmedia-live.akamaized.net/hls/live/2030677/apunt/master.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Autonómicos",Canal Sur
+https://cdnlive.shooowit.net/canalsur-live/smil:canalsur.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Autonómicos",TV3
+https://directes-tv-int.ccma.cat/live-origin/tv3-hls/master.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Autonómicos",ETB1
+https://etb-live.akamaized.net/hls/live/2020113/etb1/master.m3u8
+
+#EXTINF:-1 group-title="TV en Directo|Español|Cultural/Internacional",ARTE en Español
+https://artelive-lh.akamaihd.net/i/artelive_es@594510/master.m3u8
+
+############################
+# GRUPO 2: SERIES
+############################
+
+#EXTINF:-1 group-title="Series|Español|Infantil 0-6",Pocoyó (Clan RTVE)
+https://rtve.es/play/pocoyo.m3u8
+
+#EXTINF:-1 group-title="Series|Español|Infantil 4-6",Peppa Pig (Clan RTVE)
+https://rtve.es/play/peppapig.m3u8
+
+#EXTINF:-1 group-title="Series|Español|Infantil 6-12",Dino Dana (RTVE Play)
+https://rtve.es/play/dinodana.m3u8
+
+#EXTINF:-1 group-title="Series|Español|Familiar",Las aventuras de Tintín (RTVE Play)
+https://rtve.es/play/tintin.m3u8
+
+#EXTINF:-1 group-title="Series|Español|Autonómicos",Series ETB (ETB1)
+https://etb-live.akamaized.net/hls/live/2020113/etb1/series.m3u8
+
+#EXTINF:-1 group-title="Series|Español|Autonómicos",Series TV3 (TV3)
+https://directes-tv-int.ccma.cat/live-origin/tv3-hls/series.m3u8
+
+#EXTINF:-1 group-title="Series|Europeo|Cultural",Cortos Animados (ARTE)
+https://artelive-lh.akamaihd.net/i/artelive_es@594510/cortos.m3u8
+
+############################
+# GRUPO 3: PELÍCULAS
+############################
+
+#EXTINF:-1 group-title="Películas|Español|Familiar",Cine Infantil eFilm
+https://efilm.play.cultura.gob.es/efilm/catalogo/familia.m3u8
+
+#EXTINF:-1 group-title="Películas|Español|Familiar",Rakuten TV Free – Sección Familiar
+https://rakutentvfree.com/family.m3u8
+
+#EXTINF:-1 group-title="Películas|Español|Educativo",Documentales infantiles RTVE Play
+https://rtve.es/play/documentalesinfantiles.m3u8
+
+#EXTINF:-1 group-title="Películas|Europeo|Cultural",Animación y cortos ARTE
+https://artelive-lh.akamaihd.net/i/artelive_es@594510/films.m3u8
